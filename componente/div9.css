@@ -1,0 +1,7 @@
+.div9 {
+    background-color: rgb(121, 165, 190);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 2px solid black;
+}

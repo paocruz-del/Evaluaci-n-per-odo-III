@@ -1,0 +1,7 @@
+.div2 {
+    background-color: rgb(238, 94, 142);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 2px solid black;
+}

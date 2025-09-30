@@ -1,0 +1,12 @@
+.div7 {
+    background-color: rgb(151, 116, 248);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 2px solid black;
+}
+
+.div7 {
+  grid-column: span 2;
+  grid-row: span 2;
+}

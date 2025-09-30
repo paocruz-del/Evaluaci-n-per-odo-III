@@ -1,0 +1,11 @@
+.div1 {
+    background-color: rgb(108, 3, 124);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 2px solid black;
+}
+
+.div1 {
+  grid-column: span 2;
+}
